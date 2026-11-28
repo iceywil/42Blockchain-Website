@@ -74,6 +74,117 @@ export const socialLinks = [
 
 export const eventsList = [
   {
+    id: 41,
+    title: "OKX in Paris at Station F",
+    date: "11/2026",
+    description:
+      "An evening with the founders of Morpho, Kiln, Spiko, Bubblemaps and Merov, and a new partnership signed",
+    image: "/event/okx_paris_2026.jpg",
+    link: "https://luma.com/l27el96p",
+  },
+  {
+    id: 40,
+    title: "🏆 UBC 2026: Agentic Payments & AI Track Winner",
+    date: "11/2026",
+    description:
+      "Our members won their track at the University Blockchain Conference with ArcHive, all the way to the finals at UT Austin",
+    image: "/event/ubc_2026.jpg",
+    link: "https://devpost.com/software/archive-tkvwhb",
+  },
+  {
+    id: 39,
+    title: "Path to Subnet Owner Announcement",
+    date: "11/2026",
+    description:
+      "At the BDE afterwork, we unveiled our series of three Bittensor workshops, from a first miner to running a subnet",
+    image: "/event/path_to_subnet_2026.jpg",
+  },
+  {
+    id: 38,
+    title: "Talk: How to Get Your Project Funded, with 50 Partners",
+    date: "10/2026",
+    description:
+      "A talk, Q&A and cocktail with the Paris VC and accelerator 50 Partners, in the Damogran room at 42 Paris",
+    image: "/event/talk_50partners_2026.jpg",
+    link: "https://luma.com/so48y9da",
+  },
+  {
+    id: 37,
+    title: "Road to HackMeridian with Stellar",
+    date: "10/2026",
+    description:
+      "An online Stellar workshop and hack week on our e-learning platform, then our builders headed to HackMeridian in Lisbon",
+    image: "/event/hackmeridian_2026.jpg",
+    link: "https://luma.com/ag4d8lf5",
+  },
+  {
+    id: 36,
+    title: "Students at Op3n by Ledger N3XT",
+    date: "10/2026",
+    description:
+      "Two days at Ledger HQ with 13 university blockchain clubs: private hackathon, Ledger Donjon workshop and panels",
+    image: "/event/ledger_op3n_2026.jpg",
+  },
+  {
+    id: 35,
+    title: "42Blockchain E-learning Launch",
+    date: "06/2026",
+    description:
+      "Official launch of our e-learning platform in the Xavier Niel amphitheatre, sponsored by Ledger, with a live demo and a dev bounty",
+    image: "/event/elearning_launch_2026.jpg",
+    link: "https://elearning-42bc.xyz",
+  },
+  {
+    id: 34,
+    title: "Proof of Talk 2026",
+    date: "06/2026",
+    description: "Our members joined Proof of Talk as guests at the Louvre Palace",
+    image: "/event/proof_of_talk_2026.jpg",
+  },
+  {
+    id: 33,
+    title: "Bittensor Ecosystem Meetup with taogalaxy",
+    date: "06/2026",
+    description:
+      "Talks by the founders of Score (subnet 44), Bitstarter and taogalaxy at 42 Paris, followed by an afterwork",
+    image: "/event/bittensor_taogalaxy_2026.jpg",
+    link: "https://luma.com/9dxbko6d",
+  },
+  {
+    id: 32,
+    title: "Web3 & Blockchain Introduction Web-Conference",
+    date: "05/2026",
+    description:
+      "An online introduction to blockchain, Ethereum and the missions of the association, open to everyone",
+    image: "/event/webconf_web3_2026.jpg",
+    link: "https://youtu.be/5FGJ8ZF5M24",
+  },
+  {
+    id: 31,
+    title: "42 Paris Associations Forum",
+    date: "04/2026",
+    description:
+      "We presented 42Blockchain on stage and met the new students at our stand",
+    image: "/event/forum_asso_2026.jpg",
+  },
+  {
+    id: 30,
+    title: "Paris Blockchain Week 2026",
+    date: "04/2026",
+    description:
+      "Free tickets for our members, partnership meetings and side events around the Carrousel du Louvre",
+    image: "/event/pbw_2026.jpg",
+  },
+  {
+    id: 29,
+    title: "Hack the Block: Paris Blockchain Week Hackathon",
+    date: "04/2026",
+    description:
+      "Our team built CORLens, an XRPL payment corridor audit tool, later selected for the XRPL Commons Glow program",
+    image: "/event/hack_the_block_2026.jpg",
+    link: "https://hackathons.xrpl-commons.org/projects",
+  },
+  {
     id: 28,
     title: "Ledger x 42Blockchain @42Paris!",
     date: "06/2025",
